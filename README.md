@@ -1,0 +1,2 @@
+# publiccourse_data_science_2026
+公開講座2026のためのリポジトリ
